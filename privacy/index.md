@@ -6,14 +6,14 @@
 ## 1. Overview
 BillsHQ is a personal finance app designed for tracking recurring income, expenses, subscriptions, budgeting, and maintaining a checkbook. This Privacy Policy explains how your data is stored, synchronized, shared and protected.
 
-BillsHQ does not collect, transmit, or share any personal or financial data with the developer or any third parties. Data synchronization and Family Sharing are handled through Apple's iCloud services.
+BillsHQ does not collect personal or financial data for the developer. Data synchronization and Family Sharing are handled through Apple's iCloud services.
 
-## 2. Information Stored by the App
+## 2. Data Stored by the App
 BillsHQ stores the data needed to provide its features, including:
 
 - Recurring Bills & Income: Names, notes, categories, frequency, amounts, due dates, and payment methods.
-- Categories: Categories: Standard categories and categories you create.
-- Checkbook & Ledger: Checkbook & Ledger: Account names, transaction dates, amounts, check numbers, payee/payer details, memo notes, and transaction types.
+- Categories: Standard categories and categories you create.
+- Checkbook & Ledger: Account names, transaction dates, amounts, check numbers, payee/payer details, memo notes, and transaction types.
 - App Preferences: Currency and date formats, notification preferences, and sharing settings.
 - Family Sharing: Details needed to manage your shared data and who has access to it.
 
@@ -54,13 +54,13 @@ The developer cannot access or delete your private financial data on your behalf
 
 BillsHQ does not:
 
-- Collect personal identification or financial details.
-- Transmit any data to external servers or third-party databases.
+- Collect personal identification or financial details for the developer.
+- Send financial data to servers operated by the developer.
 - Use third-party tracking, analytics, or advertising tools.
 - Connect to your bank accounts or download financial data from financial institutions.
 - Request access to your device's contacts, photos, or location.
 
-Your data stays entirely under your control. Data synchronization and Family Sharing are handled through Apple's iCloud services.
+Data synchronization and Family Sharing are handled through Apple's iCloud services.
 
 ## 5. Security
 
@@ -76,7 +76,7 @@ For more details about how Apple handles your data, see:
 
 ## 6. Children's Privacy
 
-BillsHQ does not collect or transmit personal data from any user, including children under 13. The app is not directed toward children.
+The developer does not collect personal data through BillsHQ, including data from children. BillsHQ is not directed toward children under 13.
 
 ## 7. Changes to This Policy
 
